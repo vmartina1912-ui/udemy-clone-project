@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Udemy Clone | Online Learning</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">udemy</div>
+
+        <a href="#topics" class="category-link">Categories</a>
+
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchInput"
+                placeholder="Search for anything">
+        </div>
+
+        <nav class="nav-links">
+            <a href="#">Udemy Business</a>
+            <a href="#">Teach on Udemy</a>
+            <a href="#popular">My Learning</a>
+        </nav>
+
+        <div class="nav-icons">
+            <i class="fa-regular fa-heart"></i>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <i class="fa-regular fa-bell"></i>
+        </div>
+
+        <button class="login-btn">Log in</button>
+        <button class="signup-btn">Sign up</button>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+
+    <!-- CATEGORY MENU -->
+    <section class="menu-bar">
+
+        <a href="#recommended">Development</a>
+        <a href="#popular">Business</a>
+        <a href="#popular">Finance & Accounting</a>
+        <a href="#popular">IT & Software</a>
+        <a href="#popular">Office Productivity</a>
+        <a href="#topics">Personal Development</a>
+        <a href="#recommended">Design</a>
+        <a href="#popular">Marketing</a>
+
+    </section>
+
+
+    <!-- HERO BANNER -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Unlock Your Potential</h1>
+
+            <p>
+                Learn new skills, achieve your goals,
+                and take your career to the next level.
+            </p>
+
+            <button onclick="scrollToCourses()">
+                Explore Courses
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECOMMENDED COURSES -->
+    <section class="section-container" id="recommended">
+
+        <h2>Recommended for you</h2>
+
+        <p class="section-description">
+            Pick the best fit and start learning today.
+        </p>
+
+        <div class="course-container">
+
+            <div class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600"
+                    alt="Python data visualization">
+
+                <div class="course-info">
+                    <h3>2023 Python Data Visualisation Masterclass</h3>
+                    <p class="instructor">Col Steele</p>
+                    <p class="rating">4.9 <span>★★★★★</span> (449)</p>
+                    <p class="price"><del>₹1,999</del> ₹449</p>
+                </div>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600"
+                    alt="Programming course">
+
+                <div class="course-info">
+                    <h3>Basic to Advance Programming with EMC</h3>
+                    <p class="instructor">Col Steele</p>
+                    <p class="rating">3.9 <span>★★★★☆</span> (320)</p>
+                    <p class="price"><del>₹1,999</del> ₹449</p>
+                </div>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+                    alt="Web development bootcamp">
+
+                <div class="course-info">
+                    <h3>Web Development Bootcamp 2023</h3>
+                    <p class="instructor">Col Steele</p>
+                    <p class="rating">4.9 <span>★★★★★</span> (520)</p>
+                    <p class="price"><del>₹1,999</del> ₹449</p>
+                </div>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600"
+                    alt="UI UX design">
+
+                <div class="course-info">
+                    <h3>Master UI/UX Designing with Figma</h3>
+                    <p class="instructor">Col Steele</p>
+                    <p class="rating">4.9 <span>★★★★★</span> (610)</p>
+                    <p class="price"><del>₹1,999</del> ₹449</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECOMMENDED TOPICS -->
+    <section class="topics-section" id="topics">
+
+        <h2>Recommended Topics</h2>
+
+        <p class="section-description">
+            Explore topics that match your interests.
+        </p>
+
+        <div class="topic-search">
+            <input type="text" id="topicInput"
+                placeholder="Suggest a topic...">
+
+            <button id="addTopicBtn">Add Topic</button>
+        </div>
+
+        <div class="topic-container" id="topicContainer">
+
+            <button class="topic">Web Development</button>
+            <button class="topic">Python</button>
+            <button class="topic">JavaScript</button>
+            <button class="topic">Data Science</button>
+            <button class="topic">UI/UX Design</button>
+            <button class="topic">Digital Marketing</button>
+            <button class="topic">Artificial Intelligence</button>
+            <button class="topic">Excel</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- POPULAR COURSES -->
+    <section class="section-container" id="popular">
+
+        <h2>Popular Courses</h2>
+
+        <p class="section-description">
+            Discover courses loved by thousands of learners.
+        </p>
+
+        <div class="course-container">
+
+            <div class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600"
+                    alt="Full stack development">
+
+                <div class="course-info">
+                    <h3>The Complete Full Stack Development Course</h3>
+                    <p class="instructor">Dr. Angela Yu</p>
+                    <p class="rating">4.9 <span>★★★★★</span> (15,450)</p>
+                    <p class="price">₹599</p>
+                </div>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600"
+                    alt="Data analytics">
+
+                <div class="course-info">
+                    <h3>Data Analytics with Python</h3>
+                    <p class="instructor">John Smith</p>
+                    <p class="rating">4.8 <span>★★★★★</span> (12,250)</p>
+                    <p class="price">₹499</p>
+                </div>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600"
+                    alt="JavaScript course">
+
+                <div class="course-info">
+                    <h3>JavaScript Complete Guide for Beginners</h3>
+                    <p class="instructor">Maximilian</p>
+                    <p class="rating">4.7 <span>★★★★★</span> (9,850)</p>
+                    <p class="price">₹449</p>
+                </div>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600"
+                    alt="Graphic design">
+
+                <div class="course-info">
+                    <h3>Graphic Design Masterclass</h3>
+                    <p class="instructor">Sarah Johnson</p>
+                    <p class="rating">4.8 <span>★★★★★</span> (8,500)</p>
+                    <p class="price">₹399</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h3>Udemy</h3>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Blog</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Learn</h3>
+                <a href="#">Courses</a>
+                <a href="#">Learning Paths</a>
+                <a href="#">Certificates</a>
+                <a href="#">Student Resources</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Teach</h3>
+                <a href="#">Teach on Udemy</a>
+                <a href="#">Instructor Guidelines</a>
+                <a href="#">Teaching Resources</a>
+                <a href="#">Community</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Support</h3>
+                <a href="#">Help Center</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Accessibility</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <div class="logo footer-logo">udemy</div>
+
+            <p>© 2026 Udemy Clone. All rights reserved.</p>
+
+            <button class="language-btn">
+                <i class="fa-solid fa-globe"></i> English
+            </button>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
